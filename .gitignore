@@ -1,0 +1,13 @@
+# Uploads (keep folder, ignore contents)
+/assets/uploads/*
+!/assets/uploads/.gitkeep
+
+# OS / editor junk
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Local PHP / logs
+*.log
